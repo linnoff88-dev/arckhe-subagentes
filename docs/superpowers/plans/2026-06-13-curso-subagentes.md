@@ -2,7 +2,7 @@
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking. Build skill: `formato-curso` (ler `references/MASTER_COMPLETO.md`, `references/SVG-FUTURISTA.md`, `references/DESIGN-SYSTEM.md`, `references/CHECKLIST_REVISAO.md`). Audit: `revisar-curso`.
 
-**Goal:** Publicar um curso ARCKHÉ AI profundo sobre subagentes (Claude Code + Codex/outros), 4 trilhas × 6 módulos + 4 índices + landing, em `linnoff88-dev.github.io/arckhe-/`.
+**Goal:** Publicar um curso ARCKHÉ AI profundo sobre subagentes (Claude Code + Codex/outros), 4 trilhas × 6 módulos + 4 índices + landing, em `https://linnoff88-dev.github.io/arckhe-/`.
 
 **Architecture:** Páginas HTML estáticas self-contained no design system ARCKHÉ (Tailwind CDN + CSS/JS inline, light/dark). Cada módulo segue um molde fixo de 10 blocos. Desenhos = SVG futurista inline; telas = SVG monitor-mock + render Remotion (PNG). Construçêo faseada com gate de validaçêo no módulo-piloto M1.1.
 
@@ -30,7 +30,7 @@
 ## File Structure
 
 ```
-subagentes/
+arckhe-subagentes/
 ├── index.html                       # Landing (hero + 4 trilhas + resumo "1 tela")
 ├── docs/superpowers/{specs,plans}/  # spec + este plano
 ├── _build/remotion/                 # projeto Remotion (NêO publicado)
@@ -230,7 +230,7 @@ Cenas: (a) 5 subagentes em paralelo (T1) → `trilha1/assets/img/parallel.png`; 
 
 ### Task 5.3 Publicaçêo
 - [ ] `git remote add origin …linnoff88-dev/subagentes`; push.
-- [ ] Habilitar GitHub Pages → confirmar `linnoff88-dev.github.io/arckhe-/`.
+- [ ] Habilitar GitHub Pages → confirmar `https://linnoff88-dev.github.io/arckhe-/`.
 - [ ] Registrar no portal (`/home/nmaldaner/projetos/portal`): `src/data/courses.ts` (`platformsData` alfabético + `updatesData` topo) + trilhas em `Portal.tsx` e `PortalV2.tsx` se aplicável. Commit + push (deploy Vercel).
 - [ ] **Confirmar com o usuário** slug do repo e trilha-alvo no portal antes do push (itens abertos do spec §12).
 

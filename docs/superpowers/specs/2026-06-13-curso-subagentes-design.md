@@ -3,7 +3,7 @@
 - **Data:** 2026-06-13
 - **Status:** Aprovado para planejamento (aguardando review final do usuário)
 - **Formato:** ARCKHÉ AI (skill `formato-curso`)
-- **Hospedagem:** repo `subagentes` → `linnoff88-dev.github.io/arckhe-/` → registrar no portal `ARCKHÉ AI`
+- **Hospedagem:** repo `subagentes` → `https://linnoff88-dev.github.io/arckhe-/` → registrar no portal `ARCKHÉ AI`
 - **Idioma:** PT-BR
 - **Fonte de conteúdo:** transcriçêo do vídeo + apresentaçêo "Claude Code Subagentes" (18 slides), expandidas com profundidade própria.
 
@@ -177,7 +177,7 @@ Mapear o conceito de subagente/skill pro Codex e o princípio cross-runtime (uma
 - **Estrutura de arquivos:**
 
 ```
-subagentes/
+arckhe-subagentes/
 ├── index.html                       # Landing do curso (hero + 4 trilhas + resumo s18)
 ├── docs/superpowers/specs/          # este spec + plano
 ├── _build/remotion/                 # projeto Remotion (NêO publicado)
@@ -198,7 +198,7 @@ subagentes/
 ## 8. Publicaçêo
 
 1. Construir e validar localmente (abrir os HTML).
-2. Repo git `subagentes` → push pro GitHub `linnoff88-dev/subagentes` → habilitar **GitHub Pages** → `linnoff88-dev.github.io/arckhe-/`.
+2. Repo git `subagentes` → push pro GitHub `linnoff88-dev/subagentes` → habilitar **GitHub Pages** → `https://linnoff88-dev.github.io/arckhe-/`.
 3. Registrar no **portal** (`/home/nmaldaner/projetos/portal`): `src/data/courses.ts` (`platformsData` em ordem alfabética, `updatesData` no topo) + lista de trilhas hardcoded em `Portal.tsx` **e** `PortalV2.tsx` se entrar numa trilha do portal (ex.: "Claude Code"). Commit + push (deploy automático Vercel).
 
 ---
@@ -222,7 +222,7 @@ Cada fase = checkpoint de review.
 - Comparações canônicas (§6.1, §6.2) presentes e consistentes entre módulos.
 - T4 cobre Codex/cross-runtime e comparaçêo de modelos por papel.
 - Tema claro/escuro e nav completos em todas as páginas.
-- Publicado em `linnoff88-dev.github.io/arckhe-/` e registrado no portal.
+- Publicado em `https://linnoff88-dev.github.io/arckhe-/` e registrado no portal.
 
 ---
 
