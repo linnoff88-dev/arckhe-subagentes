@@ -2,7 +2,7 @@
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking. Build skill: `formato-curso` (ler `references/MASTER_COMPLETO.md`, `references/SVG-FUTURISTA.md`, `references/DESIGN-SYSTEM.md`, `references/CHECKLIST_REVISAO.md`). Audit: `revisar-curso`.
 
-**Goal:** Publicar um curso ARCKHÉ AI profundo sobre subagentes (Claude Code + Codex/outros), 4 trilhas × 6 módulos + 4 índices + landing, em `https://linnoff88-dev.github.io/arckhe-/`.
+**Goal:** Publicar um curso ARCKHÉ AI profundo sobre subagentes (Claude Code + Codex/outros), 4 trilhas × 6 módulos + 4 índices + landing, em `https://linnoff88-dev.github.io/arckhe-subagentes/arckhe-/`.
 
 **Architecture:** Páginas HTML estáticas self-contained no design system ARCKHÉ (Tailwind CDN + CSS/JS inline, light/dark). Cada módulo segue um molde fixo de 10 blocos. Desenhos = SVG futurista inline; telas = SVG monitor-mock + render Remotion (PNG). Construçêo faseada com gate de validaçêo no módulo-piloto M1.1.
 
@@ -54,7 +54,7 @@ Toda task de módulo executa exatamente isto:
 3. Construir a página seguindo o **molde de 10 blocos**:
    1. Nav completo (Logo + ARCKHÉ AI `text-sky-400` + 4 botões de trilha + theme toggle; trilha ativa destacada).
    2. Header: título `text-2xl font-bold` + subtítulo + duraçêo + badge da trilha.
-   3. Abertura (1 parágrafo) + **≥1 SVG futurista** (cor da trilha + ciano `#38bdf8`, glow, `role="img"`+`aria-label`, animaçêo sob `prefers-reduced-motion`).
+   3. Abertura (1 parágrafo) + **≥1 SVG futurista** (cor da trilha + ciano `#697B93`, glow, `role="img"`+`aria-label`, animaçêo sob `prefers-reduced-motion`).
    4. `<h2>Conteúdo detalhado</h2>` simples.
    5. **≥6 tópicos**; cada um com 3 seções "O que é / Por que aprender / Conceitos-chave"; indicador = número em círculo; **variedade** de componentes (≥2 grids ✓/✗, ≥1 timeline, ≥2 tip boxes, ≥1 code box).
    6. Bloco **Exemplo real**: arquivo `.md` de subagente completo (code box) comentado.
@@ -73,7 +73,7 @@ Alvo: **500–800 linhas**, sem template repetido 6×.
 3. Auto-checar contra checklist (itens 9–16 da Verificaçêo Final).
 
 ### Cores
-T1 **Emerald** · T2 **Blue** · T3 **Amber** · T4 **Purple**. Secundária de diagrama: ciano `#38bdf8`. Primary `#FACC15`, sky (ARCKHÉ AI), red (erros).
+T1 **Emerald** · T2 **Blue** · T3 **Amber** · T4 **Purple**. Secundária de diagrama: ciano `#697B93`. Primary `#FACC15`, sky (ARCKHÉ AI), red (erros).
 
 ### Verificaçêo (substitui "testes")
 "Teste" deste projeto = rodar o `CHECKLIST_REVISAO.md`/`revisar-curso` na página + abrir no navegador. Cada task de página só está "verde" quando passa o checklist correspondente.
@@ -230,7 +230,7 @@ Cenas: (a) 5 subagentes em paralelo (T1) → `trilha1/assets/img/parallel.png`; 
 
 ### Task 5.3 Publicaçêo
 - [ ] `git remote add origin …linnoff88-dev/subagentes`; push.
-- [ ] Habilitar GitHub Pages → confirmar `https://linnoff88-dev.github.io/arckhe-/`.
+- [ ] Habilitar GitHub Pages → confirmar `https://linnoff88-dev.github.io/arckhe-subagentes/arckhe-/`.
 - [ ] Registrar no portal (`/home/nmaldaner/projetos/portal`): `src/data/courses.ts` (`platformsData` alfabético + `updatesData` topo) + trilhas em `Portal.tsx` e `PortalV2.tsx` se aplicável. Commit + push (deploy Vercel).
 - [ ] **Confirmar com o usuário** slug do repo e trilha-alvo no portal antes do push (itens abertos do spec §12).
 

@@ -3,7 +3,7 @@
 - **Data:** 2026-06-13
 - **Status:** Aprovado para planejamento (aguardando review final do usuário)
 - **Formato:** ARCKHÉ AI (skill `formato-curso`)
-- **Hospedagem:** repo `subagentes` → `https://linnoff88-dev.github.io/arckhe-/` → registrar no portal `ARCKHÉ AI`
+- **Hospedagem:** repo `subagentes` → `https://linnoff88-dev.github.io/arckhe-subagentes/arckhe-/` → registrar no portal `ARCKHÉ AI`
 - **Idioma:** PT-BR
 - **Fonte de conteúdo:** transcriçêo do vídeo + apresentaçêo "Claude Code Subagentes" (18 slides), expandidas com profundidade própria.
 
@@ -94,7 +94,7 @@ Toda página de módulo segue esta ordem (respeitando os erros críticos do `for
 
 1. **Nav completo** — Logo + ARCKHÉ AI (`text-sky-400`) + 4 botões de trilha + theme toggle; trilha ativa destacada.
 2. **Header** — título `text-2xl font-bold`, subtítulo, duraçêo estimada, badge da trilha.
-3. **Abertura + SVG conceitual** — 1 parágrafo de gancho + **1 diagrama SVG futurista** (cor da trilha + ciano `#38bdf8`, glow, `role="img"`+`aria-label`, animaçêo sob `prefers-reduced-motion`).
+3. **Abertura + SVG conceitual** — 1 parágrafo de gancho + **1 diagrama SVG futurista** (cor da trilha + ciano `#697B93`, glow, `role="img"`+`aria-label`, animaçêo sob `prefers-reduced-motion`).
 4. **`<h2>Conteúdo detalhado</h2>** (simples, sem divisor ornado).
 5. **≥6 tópicos** — cada um com as 3 seções "O que é / Por que aprender / Conceitos-chave" + **variedade** de componentes (≥2 grids ✓/✗, ≥1 timeline, ≥2 tip boxes, ≥1 code box). Indicador = número em círculo (nunca seta).
 6. **Bloco Exemplo real** — arquivo `.md` de subagente completo, em code box, comentado.
@@ -172,7 +172,7 @@ Mapear o conceito de subagente/skill pro Codex e o princípio cross-runtime (uma
 
 ## 7. Formato técnico (ARCKHÉ `formato-curso`)
 
-- **Cores:** T1 Emerald, T2 Blue, T3 Amber, T4 Purple. Especiais: primary `#FACC15`, sky (ARCKHÉ AI), red (erros), ciano `#38bdf8` (secundária dos SVGs).
+- **Cores:** T1 Emerald, T2 Blue, T3 Amber, T4 Purple. Especiais: primary `#FACC15`, sky (ARCKHÉ AI), red (erros), ciano `#697B93` (secundária dos SVGs).
 - **Obrigatórios por página:** nav completo, ARCKHÉ AI, light/dark com CSS completo, theme toggle, bordas suavizadas no dark (2 regras), botões `justify-start`.
 - **Estrutura de arquivos:**
 
@@ -198,7 +198,7 @@ arckhe-subagentes/
 ## 8. Publicaçêo
 
 1. Construir e validar localmente (abrir os HTML).
-2. Repo git `subagentes` → push pro GitHub `linnoff88-dev/subagentes` → habilitar **GitHub Pages** → `https://linnoff88-dev.github.io/arckhe-/`.
+2. Repo git `subagentes` → push pro GitHub `linnoff88-dev/subagentes` → habilitar **GitHub Pages** → `https://linnoff88-dev.github.io/arckhe-subagentes/arckhe-/`.
 3. Registrar no **portal** (`/home/nmaldaner/projetos/portal`): `src/data/courses.ts` (`platformsData` em ordem alfabética, `updatesData` no topo) + lista de trilhas hardcoded em `Portal.tsx` **e** `PortalV2.tsx` se entrar numa trilha do portal (ex.: "Claude Code"). Commit + push (deploy automático Vercel).
 
 ---
@@ -222,7 +222,7 @@ Cada fase = checkpoint de review.
 - Comparações canônicas (§6.1, §6.2) presentes e consistentes entre módulos.
 - T4 cobre Codex/cross-runtime e comparaçêo de modelos por papel.
 - Tema claro/escuro e nav completos em todas as páginas.
-- Publicado em `https://linnoff88-dev.github.io/arckhe-/` e registrado no portal.
+- Publicado em `https://linnoff88-dev.github.io/arckhe-subagentes/arckhe-/` e registrado no portal.
 
 ---
 

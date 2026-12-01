@@ -2,6 +2,7 @@
 
 <html class="dark" lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Arquitetura multiagente em escala | Subagentes</title>
@@ -12,7 +13,7 @@
       theme: {
         extend: {
           colors: {
-            primary: '#FACC15',
+            primary: '#6C67BD',
             dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' }
           }
         }
@@ -65,14 +66,14 @@
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
 
     /* Light mode - cores especiais */
-    html:not(.dark) .text-primary { color: #a16207; }
-    html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
-    html:not(.dark) .border-primary\/30 { border-color: rgba(161, 98, 7, 0.25); }
-    html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .text-primary { color: #6C67BD; }
+    html:not(.dark) .bg-primary\/10 { background-color: rgba(108, 103, 189, 0.12); }
+    html:not(.dark) .border-primary\/30 { border-color: rgba(108, 103, 189, 0.35); }
+    html:not(.dark) .border-primary\/40 { border-color: rgba(108, 103, 189, 0.35); }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
 
     /* Light mode - nav */
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
@@ -98,9 +99,9 @@
       .wf-loop { stroke-dasharray: 6 5; animation: wf-dash 1.4s linear infinite; }
     }
   </style>
-<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha4/modulo-4-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha4/modulo-4-1.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha4/modulo-4-1.html" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://linnoff88-dev.github.io/arckhe-subagentes/arckhe-/curso/trilha4/modulo-4-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-subagentes/arckhe-/en/curso/trilha4/modulo-4-1.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-subagentes/arckhe-/es/curso/trilha4/modulo-4-1.html" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-4-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha4/modulo-4-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha4/modulo-4-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-4-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="../../en/curso/trilha4/modulo-4-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="../../es/curso/trilha4/modulo-4-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -219,19 +220,19 @@
 <circle cx="1.3" cy="1.3" fill="#a855f7" opacity="0.12" r="1.3"></circle>
 </pattern>
 <marker id="m41-ah" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#c084fc"></path></marker>
-<marker id="m41-ahc" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"></path></marker>
+<marker id="m41-ahc" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"></path></marker>
 </defs>
 <rect fill="url(#m41-grid)" height="300" width="1000" x="0" y="0"></rect>
 <!-- rótulos de estágio -->
 <text fill="#c084fc" font-family="Inter,sans-serif" font-size="15" font-weight="600" text-anchor="middle" x="170" y="28">1 · FIND</text>
-<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="15" font-weight="600" text-anchor="middle" x="500" y="28">2 · VERIFY</text>
+<text fill="#697B93" font-family="Inter,sans-serif" font-size="15" font-weight="600" text-anchor="middle" x="500" y="28">2 · VERIFY</text>
 <text fill="#c084fc" font-family="Inter,sans-serif" font-size="15" font-weight="600" text-anchor="middle" x="850" y="28">3 · SYNTHESIZE</text>
 <!-- FIND: frota de buscadores + laço -->
 <g font-family="Inter,sans-serif" font-size="12" font-weight="600">
-<g class="wf-a"><rect fill="#0e1b26" height="30" rx="8" stroke="#38bdf8" stroke-width="2" width="120" x="60" y="70"></rect><text fill="#bfe6ff" text-anchor="middle" x="120" y="90">buscador</text></g>
-<g class="wf-a"><rect fill="#0e1b26" height="30" rx="8" stroke="#38bdf8" stroke-width="2" width="120" x="60" y="110"></rect><text fill="#bfe6ff" text-anchor="middle" x="120" y="130">buscador</text></g>
-<g class="wf-a"><rect fill="#0e1b26" height="30" rx="8" stroke="#38bdf8" stroke-width="2" width="120" x="60" y="150"></rect><text fill="#bfe6ff" text-anchor="middle" x="120" y="170">buscador</text></g>
-<g class="wf-a"><rect fill="#0e1b26" height="30" rx="8" stroke="#38bdf8" stroke-width="2" width="120" x="60" y="190"></rect><text fill="#bfe6ff" text-anchor="middle" x="120" y="210">buscador …</text></g>
+<g class="wf-a"><rect fill="#0e1b26" height="30" rx="8" stroke="#697B93" stroke-width="2" width="120" x="60" y="70"></rect><text fill="#bfe6ff" text-anchor="middle" x="120" y="90">buscador</text></g>
+<g class="wf-a"><rect fill="#0e1b26" height="30" rx="8" stroke="#697B93" stroke-width="2" width="120" x="60" y="110"></rect><text fill="#bfe6ff" text-anchor="middle" x="120" y="130">buscador</text></g>
+<g class="wf-a"><rect fill="#0e1b26" height="30" rx="8" stroke="#697B93" stroke-width="2" width="120" x="60" y="150"></rect><text fill="#bfe6ff" text-anchor="middle" x="120" y="170">buscador</text></g>
+<g class="wf-a"><rect fill="#0e1b26" height="30" rx="8" stroke="#697B93" stroke-width="2" width="120" x="60" y="190"></rect><text fill="#bfe6ff" text-anchor="middle" x="120" y="210">buscador …</text></g>
 </g>
 <!-- laço "até secar" -->
 <path class="wf-loop" d="M120,232 C120,266 36,266 36,150 C36,64 96,70 116,70" fill="none" marker-end="url(#m41-ah)" opacity="0.7" stroke="#c084fc" stroke-width="1.8"></path>
@@ -248,10 +249,10 @@
 <g class="wf-a"><rect fill="#1a1230" height="30" rx="8" stroke="#c084fc" stroke-width="2" width="120" x="392" y="138"></rect><text fill="#e9d5ff" text-anchor="middle" x="452" y="158">cético</text></g>
 <g class="wf-a"><rect fill="#1a1230" height="30" rx="8" stroke="#c084fc" stroke-width="2" width="120" x="392" y="176"></rect><text fill="#e9d5ff" text-anchor="middle" x="452" y="196">cético</text></g>
 </g>
-<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="10.5" text-anchor="middle" x="452" y="230">maioria refuta → descarta</text>
+<text fill="#697B93" font-family="Inter,sans-serif" font-size="10.5" text-anchor="middle" x="452" y="230">maioria refuta → descarta</text>
 <!-- portêo de maioria -->
-<g filter="url(#m41-glow)"><rect fill="#0e1b26" height="64" rx="12" stroke="#38bdf8" stroke-width="2" width="96" x="556" y="118"></rect></g>
-<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="604" y="146">voto</text>
+<g filter="url(#m41-glow)"><rect fill="#0e1b26" height="64" rx="12" stroke="#697B93" stroke-width="2" width="96" x="556" y="118"></rect></g>
+<text fill="#697B93" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="604" y="146">voto</text>
 <text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="604" y="166">maioria</text>
 <g fill="none" opacity="0.5" stroke="#c084fc" stroke-width="1.8">
 <path d="M512,118 L556,135" marker-end="url(#m41-ahc)"></path>
