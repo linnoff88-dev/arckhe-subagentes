@@ -12,7 +12,7 @@ Curso completo sobre **subagentes** do Claude Code (e ambientes como Codex): fun
 3. **Modelo, custo e orquestração** — chefe inteligente, trabalhadores baratos
 4. **Avançado & cross-ambiente** — além do Claude Code (Codex, outros modelos)
 
-Parte do ecossistema [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-subagentes).
+Parte do ecossistema [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-subagentes/).
 
 ---
 
